@@ -163,13 +163,20 @@ Each exported analysis includes:
 - Mobile and web application integration
 - Multilingual user interface
 
-## 👩‍💻 Contributors
-
-Computer Engineering Students
-Necmettin Erbakan University
-
 ## 🎓 Academic Purpose
 
 This project demonstrates the practical application of
 digital image processing techniques in agricultural
 image analysis.
+
+## Developers
+
+- Duygu İrem Nigar – Computer Engineering Student
+- Maviye Türköz – Computer Engineering Student
+
+## Academic Information
+
+- University: Necmettin Erbakan University
+- Department: Computer Engineering
+- Course: Digital Image Processing
+- Academic Year: 2026–2027
